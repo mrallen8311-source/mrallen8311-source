@@ -26,3 +26,11 @@ I value integrity, accountability and continuous learning. My goal is to protect
 
 ## Career interests
 Network engineering, cybersecurity, cloud infrastructure and data center networking.
+
+## Explore my portfolio
+- [Cybersecurity portfolio](portfolio/cybersecurity/README.md)
+- [Wireshark packet analysis](portfolio/wireshark/README.md)
+- [AWS cloud labs](portfolio/aws/README.md)
+- [Network engineering labs](portfolio/network-engineering/README.md)
+
+These folders contain planned learning projects; completed work will be documented as labs are performed.
