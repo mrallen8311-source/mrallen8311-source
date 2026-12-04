@@ -1,16 +1,28 @@
-## Hi there 👋
+# Marcus R. Allen
 
-<!--
-**mrallen8311-source/mrallen8311-source** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Network Engineer | Cybersecurity | Cloud Computing**
 
-Here are some ideas to get you started:
+## About me
+Network engineering professional with 15+ years of network and systems infrastructure experience and nearly two decades in telecommunications. My background includes enterprise network design, fiber transport, data center interconnects and service assurance.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Cybersecurity professional statement
+I value integrity, accountability and continuous learning. My goal is to protect information and critical infrastructure by applying analytical thinking, network engineering expertise and cybersecurity principles to identify risks and improve resilience.
+
+## Technical skills
+- TCP/IP, VLANs, LAN/WAN, BGP, OSPF and MPLS
+- Fiber optics, DWDM, SONET and data center cross-connects
+- Incident response, troubleshooting, root cause analysis and change management
+- Wireshark and network documentation
+
+## Currently learning
+- AWS Certified Cloud Practitioner
+- Cybersecurity fundamentals and security analysis
+
+## Planned portfolio projects
+- Wireshark packet analysis
+- Cybersecurity risk assessments
+- AWS cloud networking and security labs
+- Network design and troubleshooting documentation
+
+## Career interests
+Network engineering, cybersecurity, cloud infrastructure and data center networking.
